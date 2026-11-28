@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter Characters</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Harry Potter</h1>
+            <p>View all characters from the Harry Potter universe</p>
+        </header>
+
+        <div class="filters">
+            <div class="filter-group">
+                <label for="nameInput">Name</label>
+                <input type="text" id="nameInput" placeholder="Hermione">
+            </div>
+            <div class="filter-group">
+                <label for="houseSelect">School</label>
+                <select id="houseSelect">
+                    <option value="">Choose one</option>
+                </select>
+            </div>
+        </div>
+
+        <main id="cardBox" class="cards-grid">
+            <p class="loading">Loading characters...</p>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
